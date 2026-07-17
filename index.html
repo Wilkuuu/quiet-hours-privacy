@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiet Hours — Polityka prywatności / Privacy Policy</title>
+  <meta name="description" content="Polityka prywatności aplikacji Quiet Hours (com.quiethours.app)." />
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --text: #1a1d26;
+      --muted: #5c6478;
+      --accent: #2f5bea;
+      --border: #e4e7ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #eef2ff 0%, var(--bg) 28%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    header {
+      margin-bottom: 1.75rem;
+    }
+    .brand {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.5rem;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 4vw, 2.1rem);
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 0.5rem;
+      margin: 1.25rem 0 0;
+    }
+    .lang-switch button {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 0.5rem;
+      padding: 0.4rem 0.85rem;
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 1.35rem 1.35rem 0.5rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 0.65rem;
+    }
+    p, li { color: var(--text); }
+    ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+    li { margin-bottom: 0.35rem; }
+    .muted { color: var(--muted); }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="brand">Quiet Hours</p>
+      <h1 id="page-title">Polityka prywatności</h1>
+      <p class="meta">
+        Aplikacja: Quiet Hours (<code>com.quiethours.app</code>)<br />
+        Administrator: Arkadiusz Szumacher<br />
+        Ostatnia aktualizacja: 17 lipca 2026 / Last updated: 17 July 2026
+      </p>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="btn-pl" aria-pressed="true">Polski</button>
+        <button type="button" id="btn-en" aria-pressed="false">English</button>
+      </div>
+    </header>
+
+    <article id="pl" lang="pl">
+      <section class="card">
+        <h2>1. Wstęp</h2>
+        <p>
+          Niniejsza Polityka prywatności opisuje, w jaki sposób aplikacja <strong>Quiet Hours</strong>
+          przetwarza dane w związku z korzystaniem z aplikacji na urządzeniach z systemem Android
+          oraz publikacją w Google Play.
+        </p>
+        <p>
+          Quiet Hours służy do wyciszania powiadomień wybranych aplikacji według harmonogramu.
+          Aplikacja <strong>nie posiada własnego konta użytkownika</strong> i
+          <strong>nie korzysta z własnego serwera ani Firebase</strong>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Jakie dane są przetwarzane</h2>
+        <p>Na urządzeniu użytkownika mogą być przechowywane lokalnie:</p>
+        <ul>
+          <li>lista aplikacji objętych regułami wyciszania (nazwa pakietu, etykieta aplikacji),</li>
+          <li>harmonogramy wyciszania (dni tygodnia, godziny, typ akcji),</li>
+          <li>preferencje aplikacji (język, motyw),</li>
+          <li>
+            historia zablokowanych powiadomień: nazwa aplikacji, opcjonalnie tytuł powiadomienia
+            oraz czas — wyłącznie lokalnie, w celach podglądu w aplikacji (ostatnie wpisy).
+          </li>
+        </ul>
+        <p>
+          Aby filtrować alerty, Quiet Hours wymaga uprawnienia
+          <strong>Dostęp do powiadomień</strong> (Notification Listener). Treść powiadomień innych
+          aplikacji jest przetwarzana <strong>lokalnie na urządzeniu</strong> wyłącznie w celu
+          oceny harmonogramu i ewentualnego zablokowania alertu. Aplikacja nie wysyła treści
+          powiadomień na własne serwery (takich serwerów nie ma).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Reklamy (wersja bezpłatna)</h2>
+        <p>
+          W wersji bezpłatnej wyświetlane są reklamy Google AdMob. W regionach wymagających zgody
+          (m.in. EOG) stosowany jest formularz zgody Google UMP (User Messaging Platform) zgodnie
+          z RODO.
+        </p>
+        <p>
+          Google (AdMob) może zbierać identyfikatory urządzenia/reklamowe oraz dane o korzystaniu
+          z reklam zgodnie z własnymi zasadami. Szczegóły:
+          <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Polityka prywatności Google</a>
+          oraz
+          <a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer" target="_blank">informacje o AdMob</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Subskrypcja Premium</h2>
+        <p>
+          Zakup i przywracanie Premium obsługuje <strong>Google Play Billing</strong> przez konto
+          Google w Sklepie Play. Quiet Hours nie tworzy osobnego logowania. Status subskrypcji
+          weryfikowany jest lokalnie / przez usługi Google Play. Zasady płatności i rozliczeń
+          Google: dokumentacja Google Play.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Uprawnienia</h2>
+        <ul>
+          <li><strong>Dostęp do powiadomień</strong> — niezbędne do filtrowania alertów innych aplikacji,</li>
+          <li><strong>Internet</strong> — reklamy AdMob oraz komunikacja z Google Play (Billing),</li>
+          <li><strong>Powiadomienia własne</strong> (Android 13+) — kanał ochrony / statusu harmonogramu,</li>
+          <li><strong>Uruchamianie po restarcie</strong> oraz usługa pierwszoplanowa (special use) — utrzymanie harmonogramu w tle.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Przekazywanie danych i podmioty trzecie</h2>
+        <p>
+          Quiet Hours nie sprzedaje danych użytkowników. Dane mogą być przetwarzane przez Google
+          w zakresie reklam (AdMob), zgody (UMP) oraz zakupów (Play Billing), zgodnie z politykami Google.
+        </p>
+        <p>Aplikacja nie integruje własnej analityki ani własnego backendu.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Przechowywanie i usuwanie</h2>
+        <p>
+          Dane lokalne pozostają na urządzeniu do czasu usunięcia przez użytkownika w aplikacji
+          (np. usunięcie reguł) albo odinstalowania Quiet Hours. Odinstalowanie usuwa lokalną bazę danych aplikacji.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Prawa użytkownika (RODO)</h2>
+        <p>
+          Jeśli przepisy o ochronie danych mają zastosowanie (np. RODO w EOG), możesz żądać
+          informacji o przetwarzaniu, sprostowania, usunięcia lub ograniczenia przetwarzania danych
+          osobowych, a także wniesienia skargi do właściwego organu nadzorczego.
+        </p>
+        <p>
+          W praktyce większość danych Quiet Hours jest przechowywana wyłącznie lokalnie na Twoim
+          urządzeniu — możesz je usunąć, czyszcząc dane aplikacji lub odinstalowując ją.
+          W sprawach reklam Google skorzystaj z ustawień zgody UMP / ustawień reklam Google.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Dzieci</h2>
+        <p>
+          Aplikacja nie jest skierowana do dzieci poniżej 13. roku życia i nie jest przeznaczona
+          do świadomego zbierania danych dzieci.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>10. Zmiany polityki</h2>
+        <p>
+          Polityka może być aktualizowana. Data ostatniej aktualizacji znajduje się na początku
+          dokumentu. Istotne zmiany będą odzwierciedlone w tej stronie oraz — jeśli to wymagane —
+          w informacji w Google Play.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>11. Kontakt</h2>
+        <p>
+          W sprawach prywatności skontaktuj się z administratorem poprzez dane kontaktowe podane
+          w profilu dewelopera aplikacji Quiet Hours w Google Play Console / Google Play.
+        </p>
+        <p class="muted">Administrator: Arkadiusz Szumacher</p>
+      </section>
+    </article>
+
+    <article id="en" lang="en" hidden>
+      <section class="card">
+        <h2>1. Introduction</h2>
+        <p>
+          This Privacy Policy explains how the <strong>Quiet Hours</strong> Android app processes
+          information in connection with your use of the app and its listing on Google Play.
+        </p>
+        <p>
+          Quiet Hours mutes notifications from selected apps on a schedule. The app
+          <strong>does not create user accounts</strong> and
+          <strong>does not use its own backend or Firebase</strong>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. What data is processed</h2>
+        <p>The following may be stored locally on your device:</p>
+        <ul>
+          <li>apps covered by mute rules (package name, app label),</li>
+          <li>mute schedules (days of week, times, action type),</li>
+          <li>app preferences (language, theme),</li>
+          <li>
+            blocked-notification history: app name, optional notification title, and timestamp —
+            stored only locally for in-app history (recent entries).
+          </li>
+        </ul>
+        <p>
+          To filter alerts, Quiet Hours requires <strong>Notification access</strong>
+          (Notification Listener). Notification content from other apps is processed
+          <strong>locally on your device</strong> only to evaluate schedules and optionally
+          suppress alerts. The app does not send notification content to its own servers
+          (there are none).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Ads (free version)</h2>
+        <p>
+          The free version shows Google AdMob ads. Where required (including the EEA), Google’s
+          User Messaging Platform (UMP) consent form is used for GDPR-style consent.
+        </p>
+        <p>
+          Google (AdMob) may collect advertising/device identifiers and ad-related usage data under
+          Google’s policies. See the
+          <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>
+          and
+          <a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer" target="_blank">AdMob information</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Premium subscription</h2>
+        <p>
+          Premium purchase and restore are handled by <strong>Google Play Billing</strong> via your
+          Google account in Play Store. Quiet Hours does not provide a separate login. Subscription
+          status is verified locally / through Google Play services. Payment terms follow Google Play.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Permissions</h2>
+        <ul>
+          <li><strong>Notification access</strong> — required to filter other apps’ alerts,</li>
+          <li><strong>Internet</strong> — AdMob ads and Google Play Billing,</li>
+          <li><strong>Post notifications</strong> (Android 13+) — schedule protection / status channel,</li>
+          <li><strong>Boot completed</strong> and a foreground service (special use) — keep schedules running in the background.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Sharing and third parties</h2>
+        <p>
+          Quiet Hours does not sell user data. Data may be processed by Google for ads (AdMob),
+          consent (UMP), and purchases (Play Billing) under Google’s policies.
+        </p>
+        <p>The app does not integrate first-party analytics or a first-party backend.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Retention and deletion</h2>
+        <p>
+          Local data remains on the device until you remove it in the app (e.g. delete rules) or
+          uninstall Quiet Hours. Uninstalling removes the app’s local database.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Your rights (GDPR)</h2>
+        <p>
+          Where applicable (e.g. GDPR in the EEA), you may request access, rectification, erasure,
+          or restriction of processing of personal data, and lodge a complaint with a supervisory authority.
+        </p>
+        <p>
+          In practice, most Quiet Hours data stays only on your device — you can delete it by clearing
+          app data or uninstalling. For Google ads, use the UMP consent / Google ad settings.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Children</h2>
+        <p>
+          The app is not directed at children under 13 and is not intended to knowingly collect
+          children’s data.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>10. Changes</h2>
+        <p>
+          This policy may be updated. The last-updated date is shown at the top. Material changes
+          will be reflected on this page and, where required, in Google Play information.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>11. Contact</h2>
+        <p>
+          For privacy questions, contact the developer using the contact details listed on the
+          Quiet Hours developer profile in Google Play Console / Google Play.
+        </p>
+        <p class="muted">Controller / developer: Arkadiusz Szumacher</p>
+      </section>
+    </article>
+
+    <footer>
+      Quiet Hours · <code>com.quiethours.app</code> · This page is provided for Google Play and in-app disclosure.
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var pl = document.getElementById("pl");
+      var en = document.getElementById("en");
+      var btnPl = document.getElementById("btn-pl");
+      var btnEn = document.getElementById("btn-en");
+      var title = document.getElementById("page-title");
+
+      function setLang(lang) {
+        var isPl = lang === "pl";
+        pl.hidden = !isPl;
+        en.hidden = isPl;
+        btnPl.setAttribute("aria-pressed", String(isPl));
+        btnEn.setAttribute("aria-pressed", String(!isPl));
+        document.documentElement.lang = lang;
+        title.textContent = isPl ? "Polityka prywatności" : "Privacy Policy";
+        try { localStorage.setItem("qh-privacy-lang", lang); } catch (e) {}
+      }
+
+      btnPl.addEventListener("click", function () { setLang("pl"); });
+      btnEn.addEventListener("click", function () { setLang("en"); });
+
+      var preferEn = (navigator.language || "").toLowerCase().indexOf("pl") !== 0;
+      var saved = null;
+      try { saved = localStorage.getItem("qh-privacy-lang"); } catch (e) {}
+      setLang(saved === "pl" || saved === "en" ? saved : (preferEn ? "en" : "pl"));
+    })();
+  </script>
+</body>
+</html>
